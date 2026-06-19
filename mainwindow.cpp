@@ -1,5 +1,8 @@
 #include "mainwindow.h"
 #include "./ui_mainwindow.h"
+#include "api.h"
+
+std::string clientID = Api::getClientID();
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
